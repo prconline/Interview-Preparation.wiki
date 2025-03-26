@@ -1,6 +1,8 @@
-Java 8 provides following features for Java Programming:
+**Java 8 provides following features for Java Programming:**
 
-Lambda expressions,
+1. **Lambda expressions**
+2. Method references
+Lambda expressions,1. 
 Method references,
 Functional interfaces,
 Stream API,
