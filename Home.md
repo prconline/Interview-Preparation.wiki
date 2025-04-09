@@ -62,3 +62,9 @@ This page is created for interview preparation. Feel free to visit this github w
 07. Kubernetes
 08. HLD
 09. LLD
+
+
+# DSA
+1. Array
+2. Linked List
+3. Stack
